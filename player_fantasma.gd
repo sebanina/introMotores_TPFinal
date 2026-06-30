@@ -9,7 +9,7 @@ func _physics_process(delta: float) -> void:
 	
 	velocity = input_direction * speed
 	move_and_slide()
-	
+	#direcciones
 	if input_direction != Vector2.ZERO:
 		animated_sprite_2d.play("move")
 		if input_direction.x < 0:
