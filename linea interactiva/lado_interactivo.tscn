@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://gbgm78rq665"]
+
+[ext_resource type="Script" uid="uid://d2bfsn1212psq" path="res://lado_interactivo.gd" id="1_pvm77"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_63bis"]
+b = Vector2(84.4103, 0)
+
+[node name="LadoInteractivo" type="Area2D" unique_id=1540492265 groups=["lados_puzzle"]]
+script = ExtResource("1_pvm77")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=1060309444]
+points = PackedVector2Array(0, 0, 100, 0)
+width = 5.0
+default_color = Color(0.16924527, 0.1692453, 0.16924527, 1)
+antialiased = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1230063685]
+scale = Vector2(1.1846895, 1.6344086)
+shape = SubResource("SegmentShape2D_63bis")

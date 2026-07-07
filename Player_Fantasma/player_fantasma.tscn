@@ -207,15 +207,35 @@ animations = [{
 radius = 8.0
 height = 22.0
 
+[sub_resource type="Gradient" id="Gradient_gckg0"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_u31a6"]
+gradient = SubResource("Gradient_gckg0")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 1)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gckg0"]
+radius = 31.016125
+
 [node name="PlayerFantasma" type="CharacterBody2D" unique_id=1973981542]
+motion_mode = 1
 script = ExtResource("1_gckg0")
-metadata/_edit_group_ = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2095589872]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_cuipr")
 animation = &"idle"
-frame_progress = 0.067489274
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2031056511]
 shape = SubResource("CapsuleShape2D_3pcnx")
+
+[node name="LuzFantasma" type="PointLight2D" parent="." unique_id=2093949810]
+energy = 1.8
+texture = SubResource("GradientTexture2D_u31a6")
+
+[node name="AreaLuz" type="Area2D" parent="." unique_id=328977303]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaLuz" unique_id=1998472131]
+shape = SubResource("CircleShape2D_gckg0")

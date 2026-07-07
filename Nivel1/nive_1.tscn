@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://cg0xixymw7155"]
+
+[ext_resource type="PackedScene" uid="uid://c15sdn8goeph6" path="res://Player_Fantasma/player_fantasma.tscn" id="1_j0bss"]
+[ext_resource type="Script" uid="uid://cncoulevmb8hl" path="res://Nivel1/nive_1.gd" id="1_xg0dl"]
+[ext_resource type="PackedScene" uid="uid://gbgm78rq665" path="res://linea interactiva/lado_interactivo.tscn" id="2_jag8o"]
+[ext_resource type="PackedScene" uid="uid://clim0q1lfo3t5" path="res://Puerta_Nivel/puerta.tscn" id="3_jag8o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xg0dl"]
+size = Vector2(74.28659, 74.28659)
+
+[node name="Nivel1" type="Node2D" unique_id=43780301]
+script = ExtResource("1_xg0dl")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=253378603]
+offset_right = 40.0
+offset_bottom = 38.95231
+scale = Vector2(11.976789, 6.9315534)
+color = Color(0.13682577, 0.13682574, 0.13682571, 1)
+
+[node name="PlayerFantasma" parent="." unique_id=1973981542 instance=ExtResource("1_j0bss")]
+
+[node name="Puerta" parent="." unique_id=1421582202 instance=ExtResource("3_jag8o")]
+position = Vector2(450, 117)
+scale = Vector2(0.75, 1)
+
+[node name="Triangulo" type="Node2D" parent="." unique_id=2047412977]
+position = Vector2(37, 106.000015)
+scale = Vector2(0.44914636, 0.45133314)
+
+[node name="LadoInteractivo2" parent="Triangulo" unique_id=1540492265 instance=ExtResource("2_jag8o")]
+position = Vector2(121, 198.00002)
+rotation = -1.134464
+scale = Vector2(1.2, 1.2)
+skew = 0.7853982
+
+[node name="LadoInteractivo" parent="Triangulo" unique_id=1794667680 instance=ExtResource("2_jag8o")]
+position = Vector2(220.99998, 198.00002)
+rotation = -2.0071287
+scale = Vector2(1.2, 1.2)
+skew = -0.7853982
+
+[node name="LadoInteractivo3" parent="Triangulo" unique_id=2034855814 instance=ExtResource("2_jag8o")]
+position = Vector2(121, 198)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Triangulo" unique_id=394512094]
+scale = Vector2(1, 1.0000002)
+
+[node name="Polygon2D" type="Polygon2D" parent="Triangulo/StaticBody2D" unique_id=204026221]
+position = Vector2(-42.302452, -7.6293945e-05)
+scale = Vector2(0.74538475, 0.96874845)
+color = Color(0.49859095, 0.62367475, 0.7417529, 1)
+antialiased = true
+polygon = PackedVector2Array(287.21152, 115.2142, 244.90903, 192.76224, 329.51398, 192.76224)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Triangulo/StaticBody2D" unique_id=1849670222]
+position = Vector2(171.43631, 79.76364)
+polygon = PackedVector2Array(-31.170227, 106.35159, 1.5258789e-05, 33.234863, 31.170258, 106.35159)
+
+[node name="Cuadrado" type="Node2D" parent="." unique_id=948424592]
+position = Vector2(144, 33)
+scale = Vector2(0.43554962, 0.43554962)
+
+[node name="LadoInteractivo" parent="Cuadrado" unique_id=147170361 instance=ExtResource("2_jag8o")]
+position = Vector2(218, 37)
+
+[node name="LadoInteractivo2" parent="Cuadrado" unique_id=1697816624 instance=ExtResource("2_jag8o")]
+position = Vector2(218, 133)
+
+[node name="LadoInteractivo3" parent="Cuadrado" unique_id=1292127591 instance=ExtResource("2_jag8o")]
+position = Vector2(220, 35)
+rotation = 1.5707964
+
+[node name="LadoInteractivo4" parent="Cuadrado" unique_id=974170012 instance=ExtResource("2_jag8o")]
+position = Vector2(316, 35)
+rotation = 1.5707964
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Cuadrado" unique_id=482464091]
+
+[node name="Polygon2D" type="Polygon2D" parent="Cuadrado/StaticBody2D" unique_id=1162308108]
+position = Vector2(-2082.0002, -587.00006)
+scale = Vector2(9.593756, 9.593756)
+color = Color(0.49803922, 0.62352943, 0.7411765, 1)
+polygon = PackedVector2Array(241, 66, 241, 74, 249, 74, 249, 66)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cuadrado/StaticBody2D" unique_id=1177940456]
+position = Vector2(268.6261, 84.54204)
+shape = SubResource("RectangleShape2D_xg0dl")
+
+[node name="Octagono" type="Node2D" parent="." unique_id=426334269]
+position = Vector2(147.99998, 94)
+scale = Vector2(0.63946575, 0.46234038)
+
+[node name="LadoInteractivo" parent="Octagono" unique_id=2063237793 instance=ExtResource("2_jag8o")]
+position = Vector2(265, 135)
+rotation = 1.0471976
+scale = Vector2(0.5, 1)
+
+[node name="LadoInteractivo6" parent="Octagono" unique_id=734448496 instance=ExtResource("2_jag8o")]
+position = Vector2(194.00002, 226.00002)
+rotation = 1.0471976
+scale = Vector2(0.5, 1)
+
+[node name="LadoInteractivo2" parent="Octagono" unique_id=11877293 instance=ExtResource("2_jag8o")]
+position = Vector2(217, 136)
+scale = Vector2(0.5, 1)
+
+[node name="LadoInteractivo5" parent="Octagono" unique_id=2094395136 instance=ExtResource("2_jag8o")]
+position = Vector2(217, 268)
+scale = Vector2(0.5, 1)
+
+[node name="LadoInteractivo4" parent="Octagono" unique_id=718120041 instance=ExtResource("2_jag8o")]
+position = Vector2(264.99997, 269)
+rotation = -1.0471976
+scale = Vector2(0.5, 1)
+
+[node name="LadoInteractivo8" parent="Octagono" unique_id=1650903421 instance=ExtResource("2_jag8o")]
+position = Vector2(194.00002, 178.00002)
+rotation = -1.0471976
+scale = Vector2(0.5, 1)
+
+[node name="LadoInteractivo3" parent="Octagono" unique_id=1580535650 instance=ExtResource("2_jag8o")]
+position = Vector2(290, 177)
+rotation = 1.5707964
+scale = Vector2(0.5, 1)
+
+[node name="LadoInteractivo7" parent="Octagono" unique_id=1180526285 instance=ExtResource("2_jag8o")]
+position = Vector2(195, 177)
+rotation = 1.5707964
+scale = Vector2(0.5, 1)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Octagono" unique_id=1672484157]
+
+[node name="Polygon2D" type="Polygon2D" parent="Octagono/StaticBody2D" unique_id=371788223]
+position = Vector2(212.67755, 209.80212)
+scale = Vector2(0.8103447, 0.8268825)
+color = Color(0.49803922, 0.62352943, 0.7411765, 1)
+offset = Vector2(-204.85852, -212.83023)
+antialiased = true
+polygon = PackedVector2Array(218.93277, 265.8215, 197.03949, 227.66779, 197.03949, 178.91583, 218.93277, 140.76212, 264.28314, 140.76212, 287.74023, 181.03546, 287.74023, 225.54813, 264.28314, 265.8215)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Octagono/StaticBody2D" unique_id=830146264]
+position = Vector2(236.13464, 121.12289)
+polygon = PackedVector2Array(-29.71228, 101.65671, -29.71231, 60.56143, -12.510437, 30.280731, 25.020905, 30.280731, 43.78656, 62.724365, 43.78656, 99.493805, 25.020905, 131.93744, -12.510437, 131.93744)

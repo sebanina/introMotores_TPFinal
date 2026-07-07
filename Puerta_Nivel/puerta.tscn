@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://clim0q1lfo3t5"]
+
+[ext_resource type="Script" uid="uid://dhp817jbq3kp" path="res://Puerta_Nivel/puerta.gd" id="1_nqtvy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gylpx"]
+size = Vector2(40, 40)
+
+[node name="Puerta" type="StaticBody2D" unique_id=1421582202]
+script = ExtResource("1_nqtvy")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1088103848]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.047058824, 0.047058824, 0.047058824, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1722356348]
+position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_gylpx")
