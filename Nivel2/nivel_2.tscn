@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://byipfr2elr3iu"]
+
+[ext_resource type="PackedScene" uid="uid://c15sdn8goeph6" path="res://Player_Fantasma/player_fantasma.tscn" id="1_8vl8e"]
+[ext_resource type="Script" uid="uid://dpuwomdmdjglf" path="res://Nivel2/nivel_2.gd" id="1_aeg53"]
+[ext_resource type="PackedScene" uid="uid://clim0q1lfo3t5" path="res://Puerta_Nivel/puerta.tscn" id="2_aeg53"]
+[ext_resource type="PackedScene" uid="uid://cvfiq7doobii6" path="res://Pared_Solida/pared_solida.tscn" id="3_0hqq8"]
+
+[node name="Nivel_2" type="Node2D" unique_id=997664453]
+script = ExtResource("1_aeg53")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1912429537]
+offset_right = 480.0
+offset_bottom = 270.0
+color = Color(0.101960786, 0.101960786, 0.101960786, 1)
+
+[node name="PlayerFantasma" parent="." unique_id=1973981542 instance=ExtResource("1_8vl8e")]
+position = Vector2(17, 20)
+
+[node name="Puerta" parent="." unique_id=1421582202 instance=ExtResource("2_aeg53")]
+position = Vector2(480, 230)
+rotation = 1.5707964
+scale = Vector2(1, 1.24)
+
+[node name="Limites" type="Node2D" parent="." unique_id=2121424620]
+
+[node name="ParedSolida2" parent="Limites" unique_id=207151056 instance=ExtResource("3_0hqq8")]
+position = Vector2(0, -5)
+scale = Vector2(4.7999964, 1)
+
+[node name="ParedSolida" parent="Limites" unique_id=38628512 instance=ExtResource("3_0hqq8")]
+position = Vector2(0, 275)
+scale = Vector2(4.7999964, 1)
+
+[node name="ParedSolida3" parent="Limites" unique_id=1004711525 instance=ExtResource("3_0hqq8")]
+position = Vector2(-5, -16)
+rotation = 1.5707964
+scale = Vector2(3, 1)
+
+[node name="ParedSolida4" parent="Limites" unique_id=1435506176 instance=ExtResource("3_0hqq8")]
+position = Vector2(485, -9)
+rotation = 1.5707964
+scale = Vector2(3, 1)
+
+[node name="Muros_Laberinto" type="Node2D" parent="." unique_id=790433036]
+
+[node name="ParedSolida" parent="Muros_Laberinto" unique_id=1278185014 instance=ExtResource("3_0hqq8")]
+position = Vector2(0, 49)
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida15" parent="Muros_Laberinto" unique_id=1282498000 instance=ExtResource("3_0hqq8")]
+position = Vector2(63, 180)
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida17" parent="Muros_Laberinto" unique_id=98665935 instance=ExtResource("3_0hqq8")]
+position = Vector2(430, 225)
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida6" parent="Muros_Laberinto" unique_id=2128311199 instance=ExtResource("3_0hqq8")]
+position = Vector2(103, 55)
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida9" parent="Muros_Laberinto" unique_id=396386225 instance=ExtResource("3_0hqq8")]
+position = Vector2(103, 95)
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida13" parent="Muros_Laberinto" unique_id=5204584 instance=ExtResource("3_0hqq8")]
+position = Vector2(376, 115)
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida2" parent="Muros_Laberinto" unique_id=616915590 instance=ExtResource("3_0hqq8")]
+position = Vector2(45, 54)
+rotation = 1.5707964
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida16" parent="Muros_Laberinto" unique_id=657285599 instance=ExtResource("3_0hqq8")]
+position = Vector2(58, 135)
+rotation = 1.5707964
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida5" parent="Muros_Laberinto" unique_id=1417052181 instance=ExtResource("3_0hqq8")]
+position = Vector2(108, 0)
+rotation = 1.5707964
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida10" parent="Muros_Laberinto" unique_id=349211761 instance=ExtResource("3_0hqq8")]
+position = Vector2(381, 60)
+rotation = 1.5707964
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida14" parent="Muros_Laberinto" unique_id=1778152427 instance=ExtResource("3_0hqq8")]
+position = Vector2(254, 112)
+rotation = 1.5707964
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida18" parent="Muros_Laberinto" unique_id=293973648 instance=ExtResource("3_0hqq8")]
+position = Vector2(314, 170)
+rotation = 1.5707964
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida19" parent="Muros_Laberinto" unique_id=24124917 instance=ExtResource("3_0hqq8")]
+position = Vector2(382, 220)
+rotation = 1.5707964
+scale = Vector2(0.5, 1)
+
+[node name="ParedSolida3" parent="Muros_Laberinto" unique_id=1528976840 instance=ExtResource("3_0hqq8")]
+position = Vector2(0, 140)
+scale = Vector2(0.54, 1)
+
+[node name="ParedSolida4" parent="Muros_Laberinto" unique_id=903579582 instance=ExtResource("3_0hqq8")]
+position = Vector2(0, 229.00002)
+scale = Vector2(2.5, 0.9882192)
+
+[node name="ParedSolida12" parent="Muros_Laberinto" unique_id=412632575 instance=ExtResource("3_0hqq8")]
+position = Vector2(186, 165)
+scale = Vector2(2.5, 0.9882192)
+
+[node name="ParedSolida7" parent="Muros_Laberinto" unique_id=1488420863 instance=ExtResource("3_0hqq8")]
+position = Vector2(230, 55)
+scale = Vector2(2.5, 0.988)
+
+[node name="ParedSolida8" parent="Muros_Laberinto" unique_id=874405707 instance=ExtResource("3_0hqq8")]
+position = Vector2(108, 100)
+rotation = 1.5707964
+scale = Vector2(0.75, 1)
+
+[node name="ParedSolida11" parent="Muros_Laberinto" unique_id=1720647331 instance=ExtResource("3_0hqq8")]
+position = Vector2(431, 110)
+rotation = 1.5707964
+scale = Vector2(0.5, 1)
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1692636938]
+color = Color(0, 0, 0, 1)

@@ -3,6 +3,10 @@
 [ext_resource type="Script" uid="uid://g0a0gv7v75vf" path="res://player_fantasma.gd" id="1_gckg0"]
 [ext_resource type="Texture2D" uid="uid://dq21oh4ihq40l" path="res://fantasmaLuzAsset/ghost_spritesheet.png" id="2_u31a6"]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3pcnx"]
+radius = 8.0
+height = 22.0
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_cknhp"]
 atlas = ExtResource("2_u31a6")
 region = Rect2(128, 64, 32, 32)
@@ -203,10 +207,6 @@ animations = [{
 "speed": 10.0
 }]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3pcnx"]
-radius = 8.0
-height = 22.0
-
 [sub_resource type="Gradient" id="Gradient_gckg0"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
 
@@ -217,23 +217,25 @@ fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(0.5, 1)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_gckg0"]
-radius = 31.016125
+radius = 63.126858
 
 [node name="PlayerFantasma" type="CharacterBody2D" unique_id=1973981542]
 motion_mode = 1
 script = ExtResource("1_gckg0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2031056511]
+shape = SubResource("CapsuleShape2D_3pcnx")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2095589872]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_cuipr")
 animation = &"idle"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2031056511]
-shape = SubResource("CapsuleShape2D_3pcnx")
-
 [node name="LuzFantasma" type="PointLight2D" parent="." unique_id=2093949810]
 energy = 1.8
+shadow_enabled = true
 texture = SubResource("GradientTexture2D_u31a6")
+texture_scale = 2.0
 
 [node name="AreaLuz" type="Area2D" parent="." unique_id=328977303]
 

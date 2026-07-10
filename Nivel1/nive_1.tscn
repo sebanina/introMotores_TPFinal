@@ -4,20 +4,28 @@
 [ext_resource type="Script" uid="uid://cncoulevmb8hl" path="res://Nivel1/nive_1.gd" id="1_xg0dl"]
 [ext_resource type="PackedScene" uid="uid://gbgm78rq665" path="res://linea interactiva/lado_interactivo.tscn" id="2_jag8o"]
 [ext_resource type="PackedScene" uid="uid://clim0q1lfo3t5" path="res://Puerta_Nivel/puerta.tscn" id="3_jag8o"]
+[ext_resource type="PackedScene" uid="uid://cvfiq7doobii6" path="res://Pared_Solida/pared_solida.tscn" id="5_qks1i"]
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_xg0dl"]
+polygon = PackedVector2Array(171.43631, 110.78285, 204.83301, 186.11522, 140.26608, 186.11522)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xg0dl"]
 size = Vector2(74.28659, 74.28659)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_qks1i"]
+polygon = PackedVector2Array(229.59497, 45.91899, 229.59497, 123.98128, 307.65723, 123.98128, 307.65723, 45.91899)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_5vyac"]
+polygon = PackedVector2Array(223.62419, 149.2407, 261.15552, 149.2407, 279.9212, 183.84724, 279.9212, 220.61668, 261.15552, 255.22322, 225.188, 255.22322, 206.42235, 222.77959, 206.42235, 181.68431)
 
 [node name="Nivel1" type="Node2D" unique_id=43780301]
 script = ExtResource("1_xg0dl")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=253378603]
-offset_right = 40.0
+offset_right = 40.077522
 offset_bottom = 38.95231
 scale = Vector2(11.976789, 6.9315534)
 color = Color(0.13682577, 0.13682574, 0.13682571, 1)
-
-[node name="PlayerFantasma" parent="." unique_id=1973981542 instance=ExtResource("1_j0bss")]
 
 [node name="Puerta" parent="." unique_id=1421582202 instance=ExtResource("3_jag8o")]
 position = Vector2(450, 117)
@@ -56,6 +64,9 @@ polygon = PackedVector2Array(287.21152, 115.2142, 244.90903, 192.76224, 329.5139
 position = Vector2(171.43631, 79.76364)
 polygon = PackedVector2Array(-31.170227, 106.35159, 1.5258789e-05, 33.234863, 31.170258, 106.35159)
 
+[node name="LightOccluder2D" type="LightOccluder2D" parent="Triangulo/StaticBody2D" unique_id=1814716831]
+occluder = SubResource("OccluderPolygon2D_xg0dl")
+
 [node name="Cuadrado" type="Node2D" parent="." unique_id=948424592]
 position = Vector2(144, 33)
 scale = Vector2(0.43554962, 0.43554962)
@@ -85,6 +96,9 @@ polygon = PackedVector2Array(241, 66, 241, 74, 249, 74, 249, 66)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Cuadrado/StaticBody2D" unique_id=1177940456]
 position = Vector2(268.6261, 84.54204)
 shape = SubResource("RectangleShape2D_xg0dl")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="Cuadrado/StaticBody2D" unique_id=408192502]
+occluder = SubResource("OccluderPolygon2D_qks1i")
 
 [node name="Octagono" type="Node2D" parent="." unique_id=426334269]
 position = Vector2(147.99998, 94)
@@ -141,3 +155,29 @@ polygon = PackedVector2Array(218.93277, 265.8215, 197.03949, 227.66779, 197.0394
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Octagono/StaticBody2D" unique_id=830146264]
 position = Vector2(236.13464, 121.12289)
 polygon = PackedVector2Array(-29.71228, 101.65671, -29.71231, 60.56143, -12.510437, 30.280731, 25.020905, 30.280731, 43.78656, 62.724365, 43.78656, 99.493805, 25.020905, 131.93744, -12.510437, 131.93744)
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="Octagono/StaticBody2D" unique_id=887641932]
+occluder = SubResource("OccluderPolygon2D_5vyac")
+
+[node name="PlayerFantasma" parent="." unique_id=1973981542 instance=ExtResource("1_j0bss")]
+position = Vector2(31, 29)
+
+[node name="limites" type="Node2D" parent="." unique_id=1704581346]
+
+[node name="ParedSolida" parent="limites" unique_id=207151056 instance=ExtResource("5_qks1i")]
+position = Vector2(0, 275)
+scale = Vector2(5, 1)
+
+[node name="ParedSolida3" parent="limites" unique_id=366479740 instance=ExtResource("5_qks1i")]
+position = Vector2(485, -10.000001)
+rotation = 1.5707964
+scale = Vector2(3, 1)
+
+[node name="ParedSolida4" parent="limites" unique_id=1710603575 instance=ExtResource("5_qks1i")]
+position = Vector2(-5, -11)
+rotation = 1.5707964
+scale = Vector2(3, 1)
+
+[node name="ParedSolida2" parent="limites" unique_id=537346804 instance=ExtResource("5_qks1i")]
+position = Vector2(0, -5)
+scale = Vector2(5, 1)

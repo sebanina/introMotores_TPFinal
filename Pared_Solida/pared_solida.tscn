@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cvfiq7doobii6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_750ip"]
+size = Vector2(100, 10)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_u6n4o"]
+polygon = PackedVector2Array(0, -5, 100, -5, 100, 5, 0, 5)
+
+[node name="ParedSolida" type="StaticBody2D" unique_id=207151056]
+
+[node name="Line2D" type="Line2D" parent="." unique_id=2084652505]
+points = PackedVector2Array(0, 0, 100, 0)
+default_color = Color(0.4045111, 0.40451115, 0.4045111, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1321014356]
+position = Vector2(50, 0)
+shape = SubResource("RectangleShape2D_750ip")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="." unique_id=1587607005]
+occluder = SubResource("OccluderPolygon2D_u6n4o")
